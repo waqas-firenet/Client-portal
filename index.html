@@ -13,6 +13,7 @@
             min-height: 100vh;
         }
 
+        /* Login Page */
         .login-container {
             min-height: 100vh;
             display: flex;
@@ -28,6 +29,7 @@
             width: 100%;
             padding: 32px;
             box-shadow: 0 25px 50px -12px rgba(0,0,0,0.25);
+            text-align: center;
         }
 
         .logo-icon {
@@ -42,8 +44,7 @@
             margin-bottom: 10px;
         }
 
-        .logo h1 { color: #1f2937; font-size: 24px; }
-        .input-group { margin-bottom: 20px; }
+        .input-group { margin-bottom: 20px; text-align: left; }
         .input-group label { display: block; font-weight: 600; margin-bottom: 8px; font-size: 13px; }
         .input-group input {
             width: 100%;
@@ -62,13 +63,17 @@
             font-weight: 600;
             cursor: pointer;
         }
+
+        /* Main App */
         .app-container {
             display: none;
-            max-width: 600px;
+            max-width: 1200px;
             margin: 0 auto;
             padding: 16px;
             padding-bottom: 80px;
         }
+
+        /* Header */
         .app-header {
             background: white;
             border-radius: 24px;
@@ -77,6 +82,7 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
         }
         .user-info { display: flex; align-items: center; gap: 12px; }
         .user-avatar {
@@ -91,220 +97,32 @@
             font-weight: bold;
             font-size: 20px;
         }
-        .user-details h3 { font-size: 16px; }
+        .user-details h3 { font-size: 16px; color: #1f2937; }
         .user-details p { font-size: 12px; color: #64748b; }
-        .status-badge {
-            display: inline-block;
-            padding: 4px 12px;
-            border-radius: 30px;
-            font-size: 11px;
-            font-weight: bold;
-        }
-        .status-active { background: #dcfce7; color: #166534; }
-        .status-inactive { background: #fee2e2; color: #991b1b; }
-        .notify-container { position: relative; margin-right: 12px; }
-        .notify-bell { font-size: 24px; background: none; border: none; cursor: pointer; }
-        .notify-badge {
-            position: absolute;
-            top: -5px;
-            right: -8px;
-            background: #e74c3c;
-            color: white;
-            border-radius: 50%;
-            width: 18px;
-            height: 18px;
-            font-size: 10px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-        .notify-panel {
-            position: absolute;
-            top: 45px;
-            right: 0;
-            width: 300px;
-            background: white;
-            border-radius: 20px;
-            box-shadow: 0 10px 40px rgba(0,0,0,0.15);
-            display: none;
-            max-height: 400px;
-            overflow-y: auto;
-            z-index: 100;
-        }
-        .notify-panel.show { display: block; }
-        .notify-header { padding: 12px 16px; border-bottom: 1px solid #e5e7eb; font-weight: 600; display: flex; justify-content: space-between; }
-        .notify-item { padding: 12px 16px; border-bottom: 1px solid #f0f2f5; cursor: pointer; }
-        .notify-item.unread { background: #eff6ff; }
-        .banner-warning {
-            background: linear-gradient(135deg, #f59e0b, #d97706);
-            color: white;
-            padding: 14px 16px;
-            border-radius: 16px;
-            margin-bottom: 16px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            flex-wrap: wrap;
-            gap: 10px;
-        }
-        .banner-success { background: linear-gradient(135deg, #10b981, #059669); }
-        .banner-btn {
-            background: white;
+        .logout-btn {
+            background: none;
             border: none;
-            padding: 8px 20px;
-            border-radius: 30px;
-            font-weight: bold;
+            font-size: 24px;
             cursor: pointer;
         }
-        .stats-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 12px;
-            margin-bottom: 20px;
-        }
-        .stat-card {
-            background: white;
-            border-radius: 20px;
-            padding: 16px;
-            text-align: center;
-        }
-        .stat-icon { font-size: 28px; margin-bottom: 8px; }
-        .stat-value { font-size: 24px; font-weight: bold; }
-        .quick-actions {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 10px;
-            margin-bottom: 20px;
-        }
-        .action-btn {
-            background: white;
-            border: none;
-            border-radius: 16px;
-            padding: 12px;
-            text-align: center;
-            cursor: pointer;
-        }
-        .section-card {
-            background: white;
-            border-radius: 20px;
-            padding: 16px;
-            margin-bottom: 16px;
-        }
-        .section-header {
-            display: flex;
-            justify-content: space-between;
+
+        /* Connection Status */
+        .connection-status {
+            display: inline-flex;
             align-items: center;
-            margin-bottom: 12px;
-            padding-bottom: 10px;
-            border-bottom: 2px solid #f0f2f5;
-        }
-        .badge {
-            display: inline-block;
-            padding: 4px 10px;
-            border-radius: 20px;
-            font-size: 11px;
-            font-weight: 600;
-        }
-        .badge-paid { background: #dcfce7; color: #166534; }
-        .badge-unpaid { background: #fee2e2; color: #991b1b; }
-        .badge-partial { background: #fef3c7; color: #92400e; }
-        .ping-tool {
+            gap: 6px;
             background: #f1f5f9;
-            border-radius: 16px;
-            padding: 14px;
-            margin-top: 12px;
-        }
-        .ping-input-group {
-            display: flex;
-            gap: 8px;
-            margin: 10px 0;
-        }
-        .ping-input {
-            flex: 1;
-            padding: 10px;
-            border: 1px solid #cbd5e1;
+            padding: 4px 10px;
             border-radius: 30px;
+            font-size: 11px;
+            margin-right: 12px;
         }
-        .ping-btn {
-            background: #3b82f6;
-            color: white;
-            border: none;
-            padding: 8px 20px;
-            border-radius: 30px;
-            cursor: pointer;
-        }
-        .ping-result {
-            background: #0f172a;
-            color: #a5f3fc;
-            padding: 10px;
-            border-radius: 12px;
-            font-family: monospace;
-            font-size: 12px;
-            white-space: pre-wrap;
-        }
-        .troubleshoot-box {
-            background: #fef3c7;
-            border-radius: 12px;
-            padding: 10px;
-            margin-top: 10px;
-            font-size: 12px;
-            color: #92400e;
-        }
-        .info-box {
-            background: #dbeafe;
-            border-radius: 12px;
-            padding: 12px;
-            margin-top: 12px;
-            font-size: 12px;
-            color: #1e40af;
-        }
-        .flex-between { display: flex; justify-content: space-between; align-items: center; }
-        .modal-overlay {
-            position: fixed;
-            top: 0; left: 0; right: 0; bottom: 0;
-            background: rgba(0,0,0,0.9);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            z-index: 2000;
-        }
-        .modal-popup {
-            background: white;
-            border-radius: 28px;
-            max-width: 450px;
-            width: 90%;
-            padding: 24px;
-            text-align: center;
-        }
-        .modal-title { font-size: 20px; font-weight: bold; margin-bottom: 12px; }
-        .modal-message { font-size: 14px; color: #64748b; margin-bottom: 20px; }
-        .modal-btn {
-            background: #e74c3c;
-            color: white;
-            border: none;
-            padding: 12px;
-            border-radius: 30px;
-            font-weight: bold;
-            cursor: pointer;
-            width: 100%;
-            margin-top: 8px;
-        }
-        .modal-secondary { background: #64748b; }
-        .bottom-nav {
-            position: fixed;
-            bottom: 0;
-            left: 0;
-            right: 0;
-            background: white;
-            display: flex;
-            justify-content: space-around;
-            padding: 10px 20px;
-            border-top: 1px solid #e5e7eb;
-            max-width: 600px;
-            margin: 0 auto;
-        }
-        .nav-item { text-align: center; background: none; border: none; cursor: pointer; padding: 8px; }
-        .nav-item.active .nav-label { color: #e74c3c; font-weight: 600; }
+        .status-dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+        .dot-green { background: #22c55e; box-shadow: 0 0 4px #22c55e; }
+        .dot-red { background: #ef4444; box-shadow: 0 0 4px #ef4444; }
+        .dot-yellow { background: #eab308; box-shadow: 0 0 4px #eab308; }
+
+        /* News Ticker */
         .news-ticker {
             background: #1e293b;
             color: #fbbf24;
@@ -330,6 +148,167 @@
             0% { transform: translate(0, 0); }
             100% { transform: translate(-100%, 0); }
         }
+
+        /* Stats Grid */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+        @media (min-width: 768px) {
+            .stats-grid { grid-template-columns: repeat(4, 1fr); }
+        }
+        .stat-card {
+            background: white;
+            border-radius: 20px;
+            padding: 16px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+        .stat-icon { font-size: 28px; margin-bottom: 8px; }
+        .stat-value { font-size: 24px; font-weight: bold; color: #1f2937; }
+        .stat-label { font-size: 12px; color: #64748b; margin-top: 4px; }
+
+        /* Quick Actions */
+        .quick-actions {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        .action-btn {
+            background: white;
+            border: none;
+            border-radius: 16px;
+            padding: 12px;
+            text-align: center;
+            cursor: pointer;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        .action-icon { font-size: 24px; margin-bottom: 6px; }
+        .action-label { font-size: 11px; color: #64748b; font-weight: 600; }
+
+        /* Section Cards */
+        .section-card {
+            background: white;
+            border-radius: 20px;
+            padding: 16px;
+            margin-bottom: 16px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+        .section-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #f0f2f5;
+        }
+        .section-title { font-size: 16px; font-weight: 600; color: #1f2937; }
+
+        /* Tables */
+        .data-table { overflow-x: auto; }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th, td {
+            padding: 12px 8px;
+            text-align: left;
+            border-bottom: 1px solid #e5e7eb;
+            font-size: 13px;
+        }
+        th {
+            background: #f8fafc;
+            color: #64748b;
+            font-weight: 600;
+        }
+        .badge {
+            display: inline-block;
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 11px;
+            font-weight: 600;
+        }
+        .badge-paid { background: #dcfce7; color: #166534; }
+        .badge-unpaid { background: #fee2e2; color: #991b1b; }
+        .badge-partial { background: #fef3c7; color: #92400e; }
+
+        /* Bottom Navigation */
+        .bottom-nav {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: white;
+            display: flex;
+            justify-content: space-around;
+            padding: 10px 20px;
+            box-shadow: 0 -4px 12px rgba(0,0,0,0.05);
+            border-top: 1px solid #e5e7eb;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        @media (min-width: 768px) {
+            .bottom-nav { max-width: 1200px; left: 50%; transform: translateX(-50%); right: auto; border-radius: 40px 40px 0 0; }
+        }
+        .nav-item {
+            text-align: center;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 8px;
+            border-radius: 12px;
+        }
+        .nav-item.active { background: #fef2f2; }
+        .nav-icon { font-size: 22px; margin-bottom: 4px; }
+        .nav-label { font-size: 11px; color: #64748b; }
+        .nav-item.active .nav-label { color: #e74c3c; font-weight: 600; }
+
+        /* Modal */
+        .modal-overlay {
+            position: fixed;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(0,0,0,0.7);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 2000;
+            padding: 20px;
+        }
+        .modal-popup {
+            background: white;
+            border-radius: 28px;
+            max-width: 480px;
+            width: 90%;
+            padding: 24px;
+            text-align: center;
+        }
+        .modal-title { font-size: 20px; font-weight: bold; margin-bottom: 12px; }
+        .modal-message { font-size: 14px; color: #64748b; margin-bottom: 20px; text-align: left; }
+        .modal-btn {
+            background: #e74c3c;
+            color: white;
+            border: none;
+            padding: 12px;
+            border-radius: 30px;
+            font-weight: bold;
+            cursor: pointer;
+            width: 100%;
+            margin-top: 8px;
+        }
+        .modal-secondary { background: #64748b; }
+        .button-group { display: flex; gap: 12px; margin-top: 16px; }
+        .pay-amount-input {
+            width: 100%;
+            padding: 10px;
+            border-radius: 30px;
+            border: 1px solid #cbd5e1;
+            margin-top: 4px;
+        }
+
+        /* Toast */
         .toast-message {
             position: fixed;
             bottom: 80px;
@@ -340,105 +319,73 @@
             padding: 10px 20px;
             border-radius: 30px;
             font-size: 13px;
-            z-index: 1100;
+            z-index: 1000;
+            animation: fadeUp 0.3s ease;
         }
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            margin-top: 10px;
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translate(-50%, 20px); }
+            to { opacity: 1; transform: translate(-50%, 0); }
         }
-        th, td {
-            padding: 12px 8px;
-            text-align: left;
-            border-bottom: 1px solid #e5e7eb;
+        .empty-state { text-align: center; padding: 40px; color: #64748b; }
+
+        /* Ping Tool */
+        .ping-tool {
+            background: #f1f5f9;
+            border-radius: 16px;
+            padding: 14px;
+            margin-top: 12px;
         }
-        th {
-            background: #f8fafc;
-            color: #64748b;
-            font-weight: 600;
-        }
-        .blocked-screen {
-            position: fixed;
-            top: 0; left: 0; right: 0; bottom: 0;
-            background: #1e293b;
-            z-index: 3000;
+        .ping-input-group {
             display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            padding: 20px;
-            overflow-y: auto;
-        }
-        .blocked-card {
-            background: white;
-            border-radius: 28px;
-            max-width: 550px;
-            width: 100%;
-            padding: 28px;
-            text-align: center;
-        }
-        .blocked-icon { font-size: 64px; margin-bottom: 16px; }
-        .blocked-title { font-size: 24px; font-weight: bold; color: #dc2626; margin-bottom: 12px; }
-        .blocked-message { color: #64748b; margin-bottom: 20px; }
-        .button-group {
-            display: flex;
-            gap: 12px;
-            justify-content: center;
-            margin-top: 16px;
             flex-wrap: wrap;
+            gap: 8px;
+            margin: 10px 0;
         }
-        .router-btn {
-            background: #3b82f6;
-            color: white;
+        .ping-input {
+            flex: 1;
+            padding: 10px;
+            border: 1px solid #cbd5e1;
+            border-radius: 30px;
+        }
+        .ping-btn, .router-btn, .detect-btn {
             border: none;
             padding: 10px 20px;
             border-radius: 30px;
             font-weight: bold;
             cursor: pointer;
+            color: white;
         }
-        .verify-card {
-            background: #f0fdf4;
-            border-radius: 16px;
-            padding: 12px;
-            margin-top: 12px;
-            text-align: left;
+        .ping-btn { background: #3b82f6; }
+        .router-btn { background: #8b5cf6; }
+        .detect-btn { background: #10b981; }
+        .ping-result {
+            background: #0f172a;
+            color: #a5f3fc;
+            padding: 10px;
+            border-radius: 12px;
+            font-family: monospace;
+            font-size: 12px;
+            white-space: pre-wrap;
         }
-        .qr-img {
-            width: 120px;
-            height: 120px;
-            margin: 10px auto;
-            display: block;
+        .troubleshoot-box {
+            background: #fef3c7;
+            border-radius: 12px;
+            padding: 10px;
+            margin-top: 10px;
+            font-size: 12px;
+            color: #92400e;
         }
-        .connection-status {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            background: #f1f5f9;
-            padding: 4px 10px;
-            border-radius: 30px;
-            font-size: 11px;
-            margin-right: 12px;
-        }
-        .status-dot {
-            width: 8px;
-            height: 8px;
-            border-radius: 50%;
-            display: inline-block;
-        }
-        .dot-green { background: #22c55e; box-shadow: 0 0 4px #22c55e; }
-        .dot-red { background: #ef4444; box-shadow: 0 0 4px #ef4444; }
-        .dot-yellow { background: #eab308; box-shadow: 0 0 4px #eab308; }
     </style>
 </head>
 <body>
 
 <div id="loginPage" class="login-container">
     <div class="login-card">
-        <div class="logo"><div class="logo-icon">🔥</div><h1 id="companyName">Fire.net.pk</h1><p>Client Portal</p></div>
+        <div class="logo"><div class="logo-icon">🔥</div><h1>Fire.net.pk</h1><p>Client Portal</p></div>
         <div class="input-group"><label>📱 Mobile Number</label><input type="tel" id="loginMobile" placeholder="03xxxxxxxxx"></div>
-        <div class="input-group"><label>🔐 C.Code / Password</label><input type="password" id="loginPassword"></div>
+        <div class="input-group"><label>🔐 C.Code / Password</label><input type="password" id="loginPassword" placeholder="Your C.Code"></div>
         <button class="login-btn" onclick="clientLogin()">Login →</button>
-        <div class="support-link" style="text-align:center; margin-top:16px;"><a href="#" onclick="whatsAppSupport()">Need help? Contact Support</a></div>
+        <div class="support-link" style="margin-top:16px;"><a href="#" onclick="whatsAppSupport()">Need help? Contact Support</a></div>
     </div>
 </div>
 
@@ -449,27 +396,14 @@
             <div class="user-details">
                 <h3 id="userName">--</h3>
                 <p id="userPackage">Package: --</p>
-                <div id="userStatus" style="margin-top: 4px;"></div>
             </div>
         </div>
         <div style="display: flex; align-items: center;">
-            <div id="fbStatus" class="connection-status">
-                <span class="status-dot dot-yellow"></span>
-                <span>Connecting...</span>
-            </div>
-            <div class="notify-container">
-                <button class="notify-bell" onclick="toggleNotifications()">🔔<span id="notifyBadge" class="notify-badge" style="display:none;">0</span></button>
-                <div id="notifyPanel" class="notify-panel"><div class="notify-header"><span>Notifications</span><button class="mark-read-btn" onclick="markAllRead()" style="background:none;border:none;color:#e74c3c;">Mark all read</button></div><div id="notifyList"></div></div>
-            </div>
+            <div id="fbStatus" class="connection-status"><span class="status-dot dot-yellow"></span><span>Connecting...</span></div>
             <button class="logout-btn" onclick="logout()">🔓</button>
         </div>
     </div>
-    <div id="bannerContainer"></div>
-    <div id="newsTicker" class="news-ticker">
-        <div class="ticker-content">
-            <span>📢 Loading news...</span>
-        </div>
-    </div>
+    <div id="newsTicker" class="news-ticker"><div class="ticker-content"><span>📢 Loading news...</span></div></div>
     <div id="appContent"></div>
     <div class="bottom-nav">
         <button class="nav-item" data-page="dashboard" onclick="showPage('dashboard')"><div class="nav-icon">🏠</div><div class="nav-label">Home</div></button>
@@ -482,7 +416,7 @@
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
 <script>
-    // ---------- FIREBASE ----------
+    // ---------- FIREBASE CONFIG ----------
     const firebaseConfig = {
         apiKey: 'AIzaSyDEOfh1JufNuoEIMEZ_tgt1Lg4PSLLUE7E',
         authDomain: 'complaint-b1f3c.firebaseapp.com',
@@ -499,86 +433,7 @@
     let isBlocked = false;
     let mainData = { clients: [], invoices: [], finance: [], complaints: [], notifications: [], appSettings: {}, clientNews: { text: 'Welcome', active: true } };
 
-    // ---------- CONNECTION STATUS ----------
-    function updateConnectionStatus(connected, message) {
-        const statusDiv = document.getElementById('fbStatus');
-        if (!statusDiv) return;
-        if (connected) {
-            statusDiv.innerHTML = '<span class="status-dot dot-green"></span><span>Online</span>';
-            firebaseConnected = true;
-        } else {
-            statusDiv.innerHTML = '<span class="status-dot dot-red"></span><span>Offline (cached)</span>';
-            firebaseConnected = false;
-        }
-        if (message) console.log(message);
-    }
-
-    async function initFirebase() {
-        try {
-            if (typeof firebase === 'undefined') throw new Error('Firebase SDK not loaded');
-            if (!firebase.apps.length) firebase.initializeApp(firebaseConfig);
-            db = firebase.firestore();
-            await db.collection('settings').doc('main').get();
-            updateConnectionStatus(true, 'Firebase connected');
-            startFirebaseListeners();
-            await loadFromFirebase();
-        } catch(e) {
-            console.warn('Firebase connection failed, using localStorage only', e);
-            updateConnectionStatus(false, 'Firebase offline, using cached data');
-            loadMainData();
-        }
-    }
-
-    async function loadFromFirebase() {
-        if (!db) return;
-        try {
-            const collections = ['clients', 'invoices', 'finance', 'complaints', 'notifications'];
-            for (const col of collections) {
-                const snap = await db.collection(col).get();
-                mainData[col] = snap.docs.map(d => ({ id: d.id, ...d.data() }));
-            }
-            const settingsSnap = await db.collection('settings').doc('main').get();
-            if (settingsSnap.exists) {
-                const s = settingsSnap.data();
-                mainData.appSettings = s.appSettings || {};
-                mainData.clientNews = s.clientNews || { text: 'Welcome', active: true };
-            }
-            syncToLocalStorage();
-            if (currentUser) refreshCurrentUserStatus();
-            showToast('Data synced from cloud');
-        } catch(e) {
-            console.warn('Firebase load error', e);
-            loadMainData();
-        }
-    }
-
-    function startFirebaseListeners() {
-        if (!db) return;
-        const collections = ['clients', 'invoices', 'finance', 'complaints', 'notifications'];
-        collections.forEach(col => {
-            db.collection(col).onSnapshot(snapshot => {
-                mainData[col] = snapshot.docs.map(d => ({ id: d.id, ...d.data() }));
-                syncToLocalStorage();
-                if (currentUser && !isBlocked) {
-                    refreshCurrentUserStatus();
-                    const activePage = document.querySelector('.nav-item.active')?.getAttribute('data-page') || 'dashboard';
-                    showPage(activePage);
-                    updateBell();
-                }
-            }, err => console.warn(`Firebase listener error ${col}`, err));
-        });
-        db.collection('settings').doc('main').onSnapshot(doc => {
-            if (doc.exists) {
-                const s = doc.data();
-                mainData.appSettings = s.appSettings || {};
-                mainData.clientNews = s.clientNews || { text: 'Welcome', active: true };
-                syncToLocalStorage();
-                updateNews();
-            }
-        });
-    }
-
-    // ---------- LOCALSTORAGE ----------
+    // ---------- HELPERS ----------
     function loadMainData() {
         try {
             const raw = localStorage.getItem('firenet_clean_fixed_v1');
@@ -591,65 +446,287 @@
                 mainData.notifications = parsed.notifications || [];
                 mainData.appSettings = parsed.appSettings || {};
                 mainData.clientNews = parsed.clientNews || { text: 'Welcome to client portal', active: true };
+                if (!mainData.appSettings.paymentMethods) {
+                    mainData.appSettings.paymentMethods = [
+                        { name: "JazzCash / Easypaisa", account: getSupportWA(), type: "mobile", instructions: "Send payment to this number and share screenshot." },
+                        { name: "Bank Transfer", account: "PK76 ALFH 0001 1234 5678", type: "bank", instructions: "Use C.Code as reference." }
+                    ];
+                }
             }
-        } catch(e) {}
-        if(!mainData.clients.length) mainData.clients = [{ id:'c1', name:'Umair', mobile:'03228047607', ccode:'0008', pin:'0008', package:'3 Mbps', monthlyFee:1000, active:true }];
+        } catch(e) { console.warn(e); }
+        if (!mainData.clients.length) mainData.clients = [{ id:'c1', name:'Umair', mobile:'03228047607', ccode:'0008', pin:'0008', package:'3 Mbps', monthlyFee:1000, active:true }];
+    }
+
+    async function initFirebase() {
+        try {
+            if (!firebase.apps.length) firebase.initializeApp(firebaseConfig);
+            db = firebase.firestore();
+            await db.collection('settings').doc('main').get();
+            firebaseConnected = true;
+            document.getElementById('fbStatus').innerHTML = '<span class="status-dot dot-green"></span><span>Online</span>';
+            // realtime listeners
+            db.collection('clients').onSnapshot(snap => { mainData.clients = snap.docs.map(d => ({ id: d.id, ...d.data() })); refreshCurrentPage(); });
+            db.collection('invoices').onSnapshot(snap => { mainData.invoices = snap.docs.map(d => ({ id: d.id, ...d.data() })); refreshCurrentPage(); });
+            db.collection('finance').onSnapshot(snap => { mainData.finance = snap.docs.map(d => ({ id: d.id, ...d.data() })); refreshCurrentPage(); });
+            db.collection('complaints').onSnapshot(snap => { mainData.complaints = snap.docs.map(d => ({ id: d.id, ...d.data() })); refreshCurrentPage(); });
+            db.collection('notifications').onSnapshot(snap => { mainData.notifications = snap.docs.map(d => ({ id: d.id, ...d.data() })); updateNotificationBell(); });
+        } catch(e) { console.warn('Firebase offline', e); document.getElementById('fbStatus').innerHTML = '<span class="status-dot dot-red"></span><span>Offline (cached)</span>'; firebaseConnected = false; }
     }
 
     function syncToLocalStorage() {
         try {
-            const existing = localStorage.getItem('firenet_clean_fixed_v1');
-            let fullData = existing ? JSON.parse(existing) : {};
-            fullData.clients = mainData.clients;
-            fullData.invoices = mainData.invoices;
-            fullData.finance = mainData.finance;
-            fullData.complaints = mainData.complaints;
-            fullData.notifications = mainData.notifications;
-            fullData.appSettings = mainData.appSettings;
-            fullData.clientNews = mainData.clientNews;
-            localStorage.setItem('firenet_clean_fixed_v1', JSON.stringify(fullData));
+            const existing = localStorage.getItem('firenet_clean_fixed_v1') || '{}';
+            let full = JSON.parse(existing);
+            full.clients = mainData.clients;
+            full.invoices = mainData.invoices;
+            full.finance = mainData.finance;
+            full.complaints = mainData.complaints;
+            full.notifications = mainData.notifications;
+            full.appSettings = mainData.appSettings;
+            full.clientNews = mainData.clientNews;
+            localStorage.setItem('firenet_clean_fixed_v1', JSON.stringify(full));
         } catch(e) {}
     }
 
-    // ---------- CLIENT STATUS ----------
-    function isClientInactive(client) { return client?.active === false; }
-    function refreshCurrentUserStatus() {
-        if (!currentUser) return;
-        const fresh = mainData.clients.find(c => c.id === currentUser.id);
-        if (fresh) {
-            currentUser = fresh;
-            isBlocked = isClientInactive(currentUser);
-            const statusDiv = document.getElementById('userStatus');
-            if (statusDiv) {
-                if (isBlocked) statusDiv.innerHTML = '<span class="status-badge status-inactive">⚠️ Inactive (Blocked)</span>';
-                else statusDiv.innerHTML = '<span class="status-badge status-active">✅ Active</span>';
-            }
-            if (isBlocked) showBlockedScreen();
-        }
-    }
-
     function getSupportWA() { return mainData.appSettings?.supportWhatsApp || '03001234561'; }
-    function formatMoney(amt) { return (mainData.appSettings?.currency || 'Rs.') + ' ' + (amt||0).toLocaleString(); }
+    function formatMoney(amt) { return 'Rs. ' + (amt||0).toLocaleString(); }
     function escapeHtml(str) { if(!str) return ''; return String(str).replace(/[&<>]/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;'})[m]); }
-    function showToast(msg) { let t = document.createElement('div'); t.className='toast-message'; t.innerText=msg; document.body.appendChild(t); setTimeout(()=>t.remove(),2500); }
+    function showToast(msg) { let t = document.createElement('div'); t.className='toast-message'; t.innerText=msg; document.body.appendChild(t); setTimeout(()=>t.remove(), 3000); }
 
     function getClientInvoices() { return mainData.invoices.filter(i => i.clientId === currentUser?.id || i.phone === currentUser?.mobile || i.cust === currentUser?.name); }
     function getClientFinance() { return mainData.finance.filter(f => f.clientId === currentUser?.id || f.phone === currentUser?.mobile || f.customer === currentUser?.name); }
+    function getClientComplaints() { return mainData.complaints.filter(c => c.clientId === currentUser?.id || c.phone === currentUser?.mobile || c.name === currentUser?.name); }
+    function updateNewsTicker() {
+        let tickerDiv = document.getElementById('newsTicker');
+        if (!tickerDiv) return;
+        let newsText = mainData.clientNews?.active ? mainData.clientNews.text : (mainData.news?.active ? mainData.news.text : 'Welcome to Fire.net.pk');
+        let contentDiv = tickerDiv.querySelector('.ticker-content');
+        if (contentDiv) contentDiv.innerHTML = `<span>📢 ${escapeHtml(newsText)}</span><span>📢 ${escapeHtml(newsText)}</span>`;
+    }
 
-    // ---------- NOTIFICATIONS ----------
-    function getUserNotifs() { return (mainData.notifications || []).filter(n => n.to === 'all' || n.to === currentUser?.id || n.to === currentUser?.mobile); }
-    function unreadCount() { return getUserNotifs().filter(n => !n.read).length; }
-    function updateBell() { let badge = document.getElementById('notifyBadge'); let cnt = unreadCount(); if(cnt>0) { badge.style.display='flex'; badge.innerText = cnt>9?'9+':cnt; } else badge.style.display='none'; }
-    function renderNotifications() { let container = document.getElementById('notifyList'); let items = getUserNotifs(); if(!items.length) { container.innerHTML='<div class="notify-item">No notifications</div>'; return; } container.innerHTML = items.map(n => `<div class="notify-item ${!n.read?'unread':''}" onclick="markRead('${n.id}')"><div><strong>${escapeHtml(n.title)}</strong></div><div>${escapeHtml(n.message)}</div><div style="font-size:10px;">${n.createdAt||''}</div></div>`).join(''); }
-    function markRead(id) { let n = mainData.notifications.find(x=>x.id==id); if(n) { n.read=true; syncToLocalStorage(); if(db) db.collection('notifications').doc(n.id).set(n,{merge:true}); renderNotifications(); updateBell(); } }
-    function markAllRead() { getUserNotifs().forEach(n=>n.read=true); syncToLocalStorage(); renderNotifications(); updateBell(); }
-    function toggleNotifications() { document.getElementById('notifyPanel').classList.toggle('show'); if(document.getElementById('notifyPanel').classList.contains('show')) renderNotifications(); }
+    // ---------- NOTIFICATIONS (simplified) ----------
+    function updateNotificationBell() { /* can be extended */ }
 
-    // ---------- PING TOOL ----------
+    // ---------- PAYMENT METHODS MODAL ----------
+    function generateReceiptId() {
+        let d = new Date();
+        return `FRN-${d.getFullYear()}${String(d.getMonth()+1).padStart(2,'0')}${String(d.getDate()).padStart(2,'0')}-${String(d.getHours()).padStart(2,'0')}${String(d.getMinutes()).padStart(2,'0')}${String(d.getSeconds()).padStart(2,'0')}-${Math.floor(Math.random()*9000+1000)}`;
+    }
+
+    function showPaymentModal(invoiceId = null) {
+        let amount = 0;
+        let month = new Date().toISOString().slice(0,7);
+        let client = currentUser;
+        let dueAmount = 0;
+        if (invoiceId) {
+            let invoice = getClientInvoices().find(i => i.id === invoiceId);
+            if (invoice) { amount = invoice.due || invoice.total || 0; month = invoice.billMonth || invoice.date || month; dueAmount = amount; }
+        } else {
+            let invoices = getClientInvoices();
+            dueAmount = invoices.reduce((sum, i) => sum + (i.due || 0), 0);
+            amount = dueAmount;
+        }
+        if (amount <= 0) { showToast('No dues to pay'); return; }
+        let paymentMethods = mainData.appSettings.paymentMethods || [];
+        if (!paymentMethods.length) paymentMethods = [{ name: "Bank Transfer / JazzCash", account: getSupportWA(), instructions: "Contact support." }];
+        let methodsHtml = paymentMethods.map((m, idx) => `
+            <label style="display: flex; align-items: center; gap: 8px; background: #f8fafc; padding: 12px; border-radius: 16px; margin-bottom: 8px; cursor: pointer;">
+                <input type="radio" name="paymentMethod" value="${idx}" ${idx === 0 ? 'checked' : ''}>
+                <div><div style="font-weight: 600;">${escapeHtml(m.name)}</div><div style="font-size: 12px; color: #64748b;">${escapeHtml(m.account)}</div><div style="font-size: 11px;">${escapeHtml(m.instructions || '')}</div></div>
+            </label>
+        `).join('');
+        let modalHtml = `
+            <div id="payModal" class="modal-overlay">
+                <div class="modal-popup">
+                    <div class="modal-title">💳 Pay Bill</div>
+                    <div class="modal-message">
+                        <div style="background:#f8fafc; padding:12px; border-radius:16px; margin-bottom:16px;">
+                            <div>Customer: <strong>${escapeHtml(client.name)}</strong></div>
+                            <div>C.Code: <strong>${escapeHtml(client.ccode || client.pin)}</strong></div>
+                            <div>Month: <strong>${month}</strong></div>
+                            <div>Total Due: <strong style="color:#e74c3c;">${formatMoney(amount)}</strong></div>
+                        </div>
+                        <div style="margin-bottom:16px;">
+                            <label style="font-weight:600;">Enter Amount to Pay</label>
+                            <input type="number" id="payAmount" class="pay-amount-input" value="${amount}" min="1" max="${amount}" step="1">
+                        </div>
+                        <div style="margin-bottom:16px;">
+                            <div style="font-weight:600; margin-bottom:8px;">Select Payment Method</div>
+                            ${methodsHtml}
+                        </div>
+                        <div class="button-group">
+                            <button class="modal-btn" onclick="confirmPayment('${invoiceId || ''}', '${month}')">Confirm Payment</button>
+                            <button class="modal-btn modal-secondary" onclick="closeModal('payModal')">Cancel</button>
+                        </div>
+                    </div>
+                </div>
+            </div>`;
+        document.body.insertAdjacentHTML('beforeend', modalHtml);
+    }
+
+    async function confirmPayment(invoiceId, month) {
+        let amountInput = document.getElementById('payAmount');
+        let amount = parseFloat(amountInput?.value || 0);
+        if (isNaN(amount) || amount <= 0) { showToast('Enter a valid amount'); return; }
+        let selectedRadio = document.querySelector('input[name="paymentMethod"]:checked');
+        let methodIndex = selectedRadio ? parseInt(selectedRadio.value) : 0;
+        let paymentMethods = mainData.appSettings.paymentMethods || [];
+        let selectedMethod = paymentMethods[methodIndex] || paymentMethods[0];
+        let client = currentUser;
+        let invoice = invoiceId ? getClientInvoices().find(i => i.id === invoiceId) : null;
+        let dueBefore = invoice ? invoice.due : getClientInvoices().reduce((s,i)=>s+(i.due||0),0);
+        if (amount > dueBefore) { showToast(`Amount cannot exceed due amount (${formatMoney(dueBefore)})`); return; }
+        let receiptId = generateReceiptId();
+        let newEntry = {
+            id: 'fin_' + Date.now(), type: 'income', amount: amount, mode: selectedMethod.type === 'mobile' ? 'online' : (selectedMethod.type === 'bank' ? 'bank' : 'cash'),
+            clientId: client.id, customer: client.name, phone: client.mobile, date: new Date().toISOString().slice(0,10), time: new Date().toLocaleString(),
+            by: 'client', byName: client.name, cat: 'Online Payment - ' + month, receiptId: receiptId,
+            paymentMethod: selectedMethod.name, account: selectedMethod.account
+        };
+        mainData.finance.push(newEntry); syncToLocalStorage();
+        if (db && firebaseConnected) db.collection('finance').add(newEntry).catch(e=>console.warn(e));
+        if (invoice) {
+            let paidSoFar = (invoice.received || 0) + amount;
+            invoice.received = paidSoFar; invoice.due = Math.max(0, (invoice.total || 0) - paidSoFar);
+            invoice.status = invoice.due <= 0 ? 'Paid' : 'Partial'; invoice.paidAt = new Date().toLocaleString();
+            syncToLocalStorage(); if (db && firebaseConnected) db.collection('invoices').doc(invoice.id).set(invoice, { merge: true });
+        } else {
+            let invoices = getClientInvoices().filter(i => i.due > 0).sort((a,b) => (a.billMonth || a.date) < (b.billMonth || b.date) ? -1 : 1);
+            let remaining = amount;
+            for (let inv of invoices) {
+                if (remaining <= 0) break;
+                let pay = Math.min(remaining, inv.due);
+                inv.received = (inv.received || 0) + pay; inv.due = Math.max(0, (inv.total || 0) - inv.received);
+                inv.status = inv.due <= 0 ? 'Paid' : 'Partial'; remaining -= pay;
+                syncToLocalStorage(); if (db && firebaseConnected) db.collection('invoices').doc(inv.id).set(inv, { merge: true });
+            }
+        }
+        addNotification('Payment Received', `You paid ${formatMoney(amount)} via ${selectedMethod.name}. Receipt: ${receiptId}`, client.id, true);
+        closeModal('payModal');
+        showToast(`Payment of ${formatMoney(amount)} successful! Receipt ID: ${receiptId}`);
+        refreshCurrentPage();
+    }
+
+    function addNotification(title, message, to, alertNow) { /* placeholder – can be expanded */ console.log(title, message); }
+    function closeModal(id) { let el = document.getElementById(id); if (el) el.remove(); }
+
+    // ---------- DASHBOARD ----------
+    function renderDashboard() {
+        if (!currentUser || isBlocked) return;
+        let invoices = getClientInvoices();
+        let payments = getClientFinance();
+        let complaints = getClientComplaints();
+        let totalPaid = payments.filter(p => (p.type || 'income') !== 'expense').reduce((s,p) => s + (p.amount || 0), 0);
+        let totalDue = invoices.reduce((s,i) => s + (i.due || 0), 0);
+        let pendingComplaints = complaints.filter(c => c.status !== 'Resolved').length;
+        let html = `
+            <div class="stats-grid">
+                <div class="stat-card"><div class="stat-icon">📶</div><div class="stat-value">${currentUser.package || 'Standard'}</div><div class="stat-label">Package</div></div>
+                <div class="stat-card"><div class="stat-icon">💰</div><div class="stat-value">${formatMoney(totalDue)}</div><div class="stat-label">Due Amount</div></div>
+                <div class="stat-card"><div class="stat-icon">✅</div><div class="stat-value">${formatMoney(totalPaid)}</div><div class="stat-label">Total Paid</div></div>
+                <div class="stat-card"><div class="stat-icon">🛠️</div><div class="stat-value">${pendingComplaints}</div><div class="stat-label">Active Complaints</div></div>
+            </div>
+            <div class="quick-actions">
+                <button class="action-btn" onclick="showPage('complaints')"><div class="action-icon">➕</div><div class="action-label">New Complaint</div></button>
+                <button class="action-btn" onclick="showPage('invoices')"><div class="action-icon">🧾</div><div class="action-label">View Bills</div></button>
+                <button class="action-btn" onclick="showPaymentModal()"><div class="action-icon">💳</div><div class="action-label">Pay Bill</div></button>
+                <button class="action-btn" onclick="whatsAppSupport()"><div class="action-icon">🟢</div><div class="action-label">Support</div></button>
+            </div>
+            <div class="section-card">
+                <div class="section-header"><span class="section-title">📋 Recent Invoices</span><span class="view-all" onclick="showPage('invoices')" style="color:#e74c3c; font-size:12px; cursor:pointer;">View All →</span></div>
+                ${invoices.slice(0,3).map(i => `<div style="display: flex; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid #f0f2f5;"><div><div style="font-weight:600;">${i.billMonth || i.date || '-'}</div><div style="font-size:11px; color:#64748b;">Due: ${i.dueDate || '-'}</div></div><div style="text-align:right;"><div>${formatMoney(i.total || 0)}</div><div><span class="badge ${i.due <= 0 ? 'badge-paid' : 'badge-unpaid'}">${i.due <= 0 ? 'Paid' : 'Due: ' + formatMoney(i.due)}</span></div></div></div>`).join('') || '<div class="empty-state">No invoices yet</div>'}
+            </div>
+            <div class="section-card">
+                <div class="section-header"><span class="section-title">🛠️ Recent Complaints</span><span class="view-all" onclick="showPage('complaints')" style="color:#e74c3c; font-size:12px; cursor:pointer;">View All →</span></div>
+                ${complaints.slice(0,3).map(c => `<div style="display: flex; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid #f0f2f5;"><div><div style="font-weight:600;">${c.type || 'Complaint'}</div><div style="font-size:11px; color:#64748b;">${c.date || '-'}</div></div><div><span class="badge ${c.status === 'Resolved' ? 'badge-paid' : 'badge-unpaid'}">${c.status || 'Pending'}</span></div></div>`).join('') || '<div class="empty-state">No complaints yet</div>'}
+            </div>`;
+        document.getElementById('appContent').innerHTML = html;
+    }
+
+    function renderInvoices() {
+        if (!currentUser || isBlocked) return;
+        let invoices = getClientInvoices();
+        let payments = getClientFinance();
+        let paidByMonth = {};
+        payments.forEach(p => { let month = p.billMonth || (p.date ? p.date.slice(0,7) : null); if (month) paidByMonth[month] = (paidByMonth[month] || 0) + (p.amount || 0); });
+        let html = `<div class="section-card"><div class="section-header"><span class="section-title">📄 All Invoices</span></div>
+            <div class="data-table"><table><thead><tr><th>Month</th><th>Total</th><th>Paid</th><th>Due</th><th>Status</th><th>Action</th></tr></thead><tbody>`;
+        invoices.slice().reverse().forEach(inv => {
+            let month = inv.billMonth || inv.date?.slice(0,7) || '-';
+            let total = inv.total || 0;
+            let paid = paidByMonth[month] || inv.received || 0;
+            let due = total - paid;
+            let status = due <= 0 ? 'Paid' : (paid > 0 ? 'Partial' : 'Unpaid');
+            let badgeClass = status === 'Paid' ? 'badge-paid' : (status === 'Partial' ? 'badge-partial' : 'badge-unpaid');
+            html += `<tr><td>${escapeHtml(month)}</td><td>${formatMoney(total)}</td><td>${formatMoney(paid)}</td><td>${formatMoney(due)}</td><td><span class="badge ${badgeClass}">${status}</span></td>
+                <td>${due > 0 ? `<button class="login-btn" style="padding:6px 12px; font-size:12px;" onclick="showPaymentModal('${inv.id}')">Pay Now</button>` : '<span class="badge-paid">Paid</span>'}</td></tr>`;
+        });
+        html += `</tbody></table></div><div class="info-box" style="background:#dbeafe; border-radius:12px; padding:12px; margin-top:12px;">💡 ${mainData.appSettings?.invoiceFooter || 'Thank you for choosing Fire.net.pk'}</div></div>`;
+        document.getElementById('appContent').innerHTML = html;
+    }
+
+    function renderComplaints() {
+        if (!currentUser || isBlocked) return;
+        let myComplaints = getClientComplaints();
+        let html = `<div class="section-card"><div class="section-header"><span class="section-title">➕ New Complaint</span></div>
+            <select id="compType"><option>Internet Down</option><option>Slow Speed</option><option>Payment Issue</option><option>Wire Issue</option><option>Device Issue</option><option>Package Change</option><option>Other</option></select>
+            <textarea id="compMsg" rows="3" placeholder="Describe your issue..."></textarea>
+            <button class="login-btn" onclick="submitComplaint()">Submit Complaint</button>
+        </div><div class="section-card"><div class="section-header"><span class="section-title">📋 My Complaints</span></div>`;
+        if (myComplaints.length) {
+            html += `<div class="data-table"><table><thead><tr><th>Date</th><th>Type</th><th>Status</th><th>Response</th></tr></thead><tbody>`;
+            myComplaints.slice().reverse().forEach(c => {
+                html += `<tr><td>${c.date || '-'}</td><td>${escapeHtml(c.type)}</td><td><span class="badge ${c.status === 'Resolved' ? 'badge-paid' : 'badge-unpaid'}">${c.status || 'Pending'}</span></td><td>${c.response || c.resolvedAt || '-'}</td></tr>`;
+            });
+            html += `</tbody></table></div>`;
+        } else { html += '<div class="empty-state">No complaints yet</div>'; }
+        html += `</div>`;
+        document.getElementById('appContent').innerHTML = html;
+    }
+
+    function submitComplaint() {
+        let type = document.getElementById('compType').value;
+        let details = document.getElementById('compMsg').value.trim();
+        if (!details) { showToast('Please describe your issue'); return; }
+        let newComp = {
+            id: 'cmp_' + Date.now(), clientId: currentUser.id, name: currentUser.name, phone: currentUser.mobile,
+            type: type, details: details, status: 'Pending', date: new Date().toISOString().slice(0,10),
+            time: new Date().toLocaleString(), source: 'client_portal'
+        };
+        mainData.complaints.push(newComp);
+        syncToLocalStorage();
+        if (db && firebaseConnected) db.collection('complaints').add(newComp).catch(e=>console.warn(e));
+        showToast('Complaint submitted successfully!');
+        document.getElementById('compMsg').value = '';
+        renderComplaints();
+    }
+
+    // ---------- NETWORK PAGE ----------
+    async function detectRouterIp() {
+        const commonIps = ['192.168.18.1', '192.168.1.1', '192.168.0.1', '192.168.8.1', '192.168.100.1', '10.0.0.1', '172.16.0.1'];
+        for (const ip of commonIps) {
+            try {
+                const controller = new AbortController();
+                const timeout = setTimeout(() => controller.abort(), 1500);
+                await fetch('http://' + ip, { method: 'HEAD', mode: 'no-cors', signal: controller.signal });
+                clearTimeout(timeout);
+                return ip;
+            } catch(e) {}
+        }
+        return null;
+    }
+    async function detectAndSetRouterIp() {
+        let input = document.getElementById('routerIpInput');
+        if (!input) return;
+        input.value = 'Detecting...';
+        let detected = await detectRouterIp();
+        if (detected) { input.value = detected; showToast('Router IP detected: ' + detected); }
+        else { input.value = '192.168.18.1'; showToast('Could not detect automatically. Using default PTCL IP.'); }
+    }
     async function performPing(host) {
         let resultDiv = document.getElementById('pingResult');
         let troubleshootDiv = document.getElementById('troubleshootResult');
-        if(!resultDiv) return;
+        if (!resultDiv) return;
         resultDiv.innerHTML = '🏓 Pinging ' + host + ' ...\n';
         let start = Date.now();
         try {
@@ -660,355 +737,112 @@
             clearTimeout(timeout);
             let elapsed = Date.now() - start;
             resultDiv.innerHTML = `✅ SUCCESS: ${host} responded in ${elapsed}ms\n✅ Connection is working.`;
-            if(troubleshootDiv) troubleshootDiv.innerHTML = '';
+            if (troubleshootDiv) troubleshootDiv.innerHTML = '';
         } catch(e) {
             let elapsed = Date.now() - start;
             resultDiv.innerHTML = `❌ FAILED: ${host} - No response after ${elapsed}ms\n❌ Connection issue detected.`;
-            if(troubleshootDiv) {
+            if (troubleshootDiv) {
                 let isRouter = host.includes('192.168') || host.includes('10.0') || host.includes('172.');
-                if(isRouter) {
+                if (isRouter) {
                     troubleshootDiv.innerHTML = `<strong>🔧 Router Troubleshooting:</strong><br>• Ensure you are connected to WiFi<br>• Restart router (unplug 30 sec)<br>• Check sticker for correct IP<br>• Try forgetting and reconnecting to WiFi`;
                 } else {
-                    let due = getClientInvoices().reduce((s,i)=>s+(i.due||0),0);
-                    troubleshootDiv.innerHTML = `<strong>🔧 Internet Troubleshooting:</strong><br>• Restart router and modem<br>• Check if bill is paid (Due: ${formatMoney(due)})<br>• Contact support: ${getSupportWA()}<br>• Move closer to router`;
+                    troubleshootDiv.innerHTML = `<strong>🔧 Internet Troubleshooting:</strong><br>• Restart router and modem<br>• Contact support: ${getSupportWA()}<br>• Move closer to router`;
                 }
             }
         }
     }
-
-    // ---------- PAYMENT VERIFICATION MODAL (with Open in New Tab) ----------
-    function generateReceiptId(invoice) {
-        if (invoice.receiptId) return invoice.receiptId;
-        let d = new Date();
-        return `FRN-${d.getFullYear()}${String(d.getMonth()+1).padStart(2,'0')}${String(d.getDate()).padStart(2,'0')}-${String(d.getHours()).padStart(2,'0')}${String(d.getMinutes()).padStart(2,'0')}${String(d.getSeconds()).padStart(2,'0')}-${Math.floor(Math.random()*9000+1000)}`;
-    }
-    function getVerificationUrl(receiptId) { return window.location.href.split('?')[0] + '?verify=' + encodeURIComponent(receiptId); }
-    function showPaymentVerificationModal(invoiceId) {
-        let invoice = getClientInvoices().find(i => i.id === invoiceId);
-        if (!invoice) return;
-        let payments = getClientFinance().filter(f => f.billMonth === invoice.billMonth || (f.cat && f.cat.includes(invoice.billMonth)));
-        let paidAmount = payments.reduce((sum, p) => sum + (p.amount || 0), 0);
-        let due = (invoice.total || 0) - paidAmount;
-        let status = due <= 0 ? 'Paid' : (paidAmount > 0 ? 'Partial' : 'Unpaid');
-        let receiptId = generateReceiptId(invoice);
-        let verifyUrl = getVerificationUrl(receiptId);
-        let qrUrl = `https://api.qrserver.com/v1/create-qr-code/?size=160x160&data=${encodeURIComponent(verifyUrl)}`;
-        let modalHtml = `
-        <div id="verifyModal" class="modal-overlay">
-            <div class="modal-popup">
-                <div class="modal-title">✅ Payment Verification</div>
-                <div class="modal-message" style="text-align:left;">
-                    <div class="flex-between"><span>Invoice Month:</span><strong>${invoice.billMonth || invoice.date || '-'}</strong></div>
-                    <div class="flex-between"><span>Total Amount:</span><strong>${formatMoney(invoice.total || 0)}</strong></div>
-                    <div class="flex-between"><span>Paid Amount:</span><strong>${formatMoney(paidAmount)}</strong></div>
-                    <div class="flex-between"><span>Remaining Due:</span><strong style="color:#dc2626">${formatMoney(due)}</strong></div>
-                    <div class="flex-between"><span>Status:</span><strong class="badge ${status === 'Paid' ? 'badge-paid' : (status === 'Partial' ? 'badge-partial' : 'badge-unpaid')}">${status}</strong></div>
-                    <div class="flex-between" style="margin-top:12px;"><span>Receipt ID:</span><strong>${receiptId}</strong></div>
-                </div>
-                <div style="text-align:center; margin:15px 0;">
-                    <img src="${qrUrl}" class="qr-img" style="width:140px;height:140px;" onerror="this.src='https://quickchart.io/qr?size=140&text=${encodeURIComponent(verifyUrl)}'">
-                    <div style="font-size:11px; color:#64748b;">Scan to verify payment online</div>
-                </div>
-                <div class="verify-card">
-                    <div style="font-weight:600;">🔗 Verification Link:</div>
-                    <div style="word-break:break-all; font-size:12px;">${verifyUrl}</div>
-                    <div class="button-group" style="margin-top:8px;">
-                        <button class="login-btn" style="padding:8px;" onclick="copyToClipboard('${verifyUrl}')">📋 Copy Link</button>
-                        <button class="login-btn" style="padding:8px; background:#3b82f6;" onclick="window.open('${verifyUrl}', '_blank')">🔗 Open Verification Page</button>
-                        <button class="login-btn modal-secondary" style="padding:8px;" onclick="whatsAppShareVerification('${verifyUrl}', '${invoice.billMonth || invoice.date}', '${formatMoney(due)}')">📱 Share on WhatsApp</button>
-                    </div>
-                </div>
-                <button class="modal-btn modal-secondary" onclick="closeModal('verifyModal')">Close</button>
-            </div>
-        </div>`;
-        document.body.insertAdjacentHTML('beforeend', modalHtml);
-    }
-    function whatsAppShareVerification(link, month, due) {
-        let msg = `*Payment Verification - ${mainData.appSettings?.companyName || 'Fire.net.pk'}*%0AMonth: ${month}%0ADue: ${due}%0AVerify here: ${link}`;
-        let wa = getSupportWA().replace(/\D/g,'');
-        let num = wa.startsWith('92') ? wa : '92' + wa.slice(1);
-        window.open(`https://wa.me/${num}?text=${msg}`, '_blank');
-    }
-    function showPaymentModal(invoiceId) {
-        let invoice = getClientInvoices().find(i=>i.id===invoiceId);
-        if(!invoice) return;
-        let amount = invoice.due || invoice.total || 0;
-        let month = invoice.billMonth || invoice.date || 'current';
-        let details = `Pay to: ${mainData.appSettings?.companyName||'Fire.net.pk'}\nClient: ${currentUser.name}\nC.Code: ${currentUser.ccode||currentUser.pin}\nMonth: ${month}\nAmount: ${formatMoney(amount)}\nSupport: ${getSupportWA()}`;
-        let qrUrl = `https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=${encodeURIComponent(details)}`;
-        let modalHtml = `<div id="payModal" class="modal-overlay"><div class="modal-popup"><div class="modal-title">💳 Pay Bill</div><div class="modal-message"><div style="background:#f8fafc;padding:12px;border-radius:16px;margin-bottom:12px;"><div>Month: <strong>${month}</strong></div><div>Amount: <strong style="font-size:20px;color:#e74c3c">${formatMoney(amount)}</strong></div><div>Ref: ${currentUser.ccode||currentUser.pin}</div></div><div style="text-align:center;"><img src="${qrUrl}" style="width:150px;height:150px;"><div style="font-size:11px;">Scan with JazzCash/Easypaisa</div></div><div style="background:#fef3c7;border-radius:12px;padding:10px;margin:12px 0;font-size:12px;">📌 Send amount to <strong>${getSupportWA()}</strong> and share screenshot on WhatsApp.</div><button class="modal-btn" onclick="copyToClipboard('${details.replace(/'/g, "\\'")}')">📋 Copy Details</button><button class="modal-btn modal-secondary" onclick="sendPaymentConfirmation('${amount}','${month}')">📱 Confirm on WhatsApp</button><button class="modal-btn modal-secondary" onclick="closeModal('payModal')">Close</button></div></div></div>`;
-        document.body.insertAdjacentHTML('beforeend', modalHtml);
-    }
-    function copyToClipboard(text) { navigator.clipboard.writeText(text).then(() => showToast('Copied!')).catch(() => showToast('Failed to copy')); }
-    function sendPaymentConfirmation(amount, month) {
-        let wa = getSupportWA().replace(/\D/g,'');
-        let num = wa.startsWith('92')?wa:'92'+wa.slice(1);
-        let msg = `*Payment Confirmation*%0AName: ${currentUser.name}%0ACode: ${currentUser.ccode||currentUser.pin}%0AMonth: ${month}%0AAmount: ${formatMoney(amount)}%0ATxnID: [your ID]%0APlease confirm payment.`;
-        window.open(`https://wa.me/${num}?text=${msg}`,'_blank');
-        closeModal('payModal');
-    }
-    function closeModal(id) { let el = document.getElementById(id); if(el) el.remove(); }
-
-    // ---------- INVOICE TABLE ----------
-    function renderInvoicesTable(showActions = true) {
-        let invoices = getClientInvoices();
-        let payments = getClientFinance();
-        if(!invoices.length) return '<div class="empty-state">No invoices found</div>';
-        let paidByMonth = {};
-        payments.forEach(p => { let month = p.billMonth || (p.date ? p.date.slice(0,7) : null); if(month) paidByMonth[month] = (paidByMonth[month] || 0) + (p.amount || 0); });
-        let html = `<div class="data-table"><table><thead>
-            <tr><th>Month</th><th>Total</th><th>Paid</th><th>Due</th><th>Status</th>${showActions ? '<th>Actions</th>' : ''} </tr>
-            </thead><tbody>`;
-        invoices.slice().reverse().forEach(inv => {
-            let month = inv.billMonth || inv.date?.slice(0,7) || '-';
-            let total = inv.total || 0;
-            let paid = paidByMonth[month] || inv.received || 0;
-            let due = total - paid;
-            let status = due <= 0 ? 'Paid' : (paid > 0 ? 'Partial' : 'Unpaid');
-            let badgeClass = status === 'Paid' ? 'badge-paid' : (status === 'Partial' ? 'badge-partial' : 'badge-unpaid');
-            let actionButtons = '';
-            if(showActions) {
-                actionButtons = `<div class="button-group" style="flex-direction:column; gap:6px;">
-                                    ${due > 0 ? `<button class="login-btn" style="padding:4px 8px; font-size:11px;" onclick="showPaymentModal('${inv.id}')">💳 Pay Now</button>` : ''}
-                                    <button class="login-btn modal-secondary" style="padding:4px 8px; font-size:11px;" onclick="showPaymentVerificationModal('${inv.id}')">✅ Verify Payment</button>
-                                </div>`;
-            }
-            html += `<tr>
-                <td>${escapeHtml(month)}</td
-                <td>${formatMoney(total)}</td
-                <td>${formatMoney(paid)}</td
-                <td>${formatMoney(due)}</td
-                <td><span class="badge ${badgeClass}">${status}</span></td
-                ${showActions ? `<td style="min-width:110px;">${actionButtons}</td>` : ''}
-            </tr>`;
-        });
-        html += `</tbody></table></div>`;
-        return html;
-    }
-
-    // ---------- COMPLAINTS (FULLY SYNCED) ----------
-    function renderComplaints() {
-        if(!currentUser || isBlocked) return;
-        let myComplaints = mainData.complaints.filter(c => c.clientId === currentUser.id || c.phone === currentUser.mobile || c.name === currentUser.name);
-        let html = `<div class="section-card"><div class="section-header"><span class="section-title">➕ New Complaint</span></div>
-            <select id="compType"><option>Internet Down</option><option>Slow Speed</option><option>Payment Issue</option><option>Wire Issue</option><option>Device Issue</option><option>Package Change</option><option>Other</option></select>
-            <textarea id="compMsg" rows="3" placeholder="Describe your issue..."></textarea>
-            <button class="login-btn" onclick="submitComplaint()">Submit Complaint</button>
-        </div>
-        <div class="section-card"><div class="section-header"><span class="section-title">📋 My Complaints</span></div>`;
-        if(myComplaints.length) {
-            myComplaints.slice().reverse().forEach(c => {
-                html += `<div style="padding:12px 0;border-bottom:1px solid #f0f2f5;">
-                            <div><strong>${escapeHtml(c.type)}</strong> <span class="badge ${c.status==='Resolved'?'badge-paid':'badge-unpaid'}" style="float:right">${c.status||'Pending'}</span></div>
-                            <div style="font-size:11px;">${c.date||'-'}</div>
-                            <div>${escapeHtml(c.details||'')}</div>
-                         </div>`;
-            });
-        } else { html += '<div class="empty-state">No complaints yet</div>'; }
-        html += `</div>`;
-        document.getElementById('appContent').innerHTML = html;
-    }
-
-    function submitComplaint() {
-        let type = document.getElementById('compType').value;
-        let details = document.getElementById('compMsg').value.trim();
-        if (!details) { showToast('Please describe your issue'); return; }
-        const newComplaint = {
-            id: 'cmp_' + Date.now(),
-            clientId: currentUser.id,
-            name: currentUser.name,
-            phone: currentUser.mobile,
-            type: type,
-            details: details,
-            status: 'Pending',
-            date: new Date().toISOString().slice(0,10),
-            time: new Date().toLocaleString(),
-            createdAt: new Date().toISOString(),
-            source: 'client_portal'
-        };
-        mainData.complaints.push(newComplaint);
-        const adminNotif = { id: 'notif_' + Date.now(), title: 'New Complaint from ' + currentUser.name, message: type + ': ' + details.substring(0,80), to: 'admin', read: false, createdAt: new Date().toLocaleString() };
-        mainData.notifications.push(adminNotif);
-        const clientNotif = { id: 'notif_' + Date.now() + '_client', title: 'Complaint Submitted', message: 'Your complaint has been received. We will respond soon.', to: currentUser.id, read: false, createdAt: new Date().toLocaleString() };
-        mainData.notifications.push(clientNotif);
-        syncToLocalStorage();
-        if (db && firebaseConnected) {
-            db.collection('complaints').add(newComplaint).catch(e => console.warn(e));
-            db.collection('notifications').add(adminNotif).catch(e => console.warn(e));
-            db.collection('notifications').add(clientNotif).catch(e => console.warn(e));
-        }
-        showToast('Complaint submitted successfully!');
-        document.getElementById('compMsg').value = '';
-        renderComplaints();
-        updateBell();
-    }
-
-    // ---------- NETWORK PAGE ----------
     function showNetworkPage() {
-        if(!currentUser || isBlocked) return;
+        if (!currentUser || isBlocked) return;
         let html = `<div class="section-card"><div class="section-header"><span class="section-title">📡 Network Tools</span></div>
             <div class="ping-tool"><div class="ping-title">🌐 Router Access & Ping Test</div>
-            <div class="ping-input-group"><input type="text" id="routerIpInput" class="ping-input" placeholder="Router IP (e.g., 192.168.18.1)" value="192.168.18.1"><button class="router-btn" onclick="openRouterPage()">🚪 Router</button></div>
+            <div class="ping-input-group"><input type="text" id="routerIpInput" class="ping-input" placeholder="Router IP" value="192.168.18.1"><button class="detect-btn" onclick="detectAndSetRouterIp()">🔍 Detect</button><button class="router-btn" onclick="openRouterPage()">🚪 Open Router</button></div>
             <div class="ping-input-group"><input type="text" id="pingHostInput" class="ping-input" placeholder="Host to ping (e.g., google.com)" value="google.com"><button class="ping-btn" onclick="performPing(document.getElementById('pingHostInput').value)">Ping</button></div>
             <div id="pingResult" class="ping-result"></div><div id="troubleshootResult" class="troubleshoot-box"></div></div>
-            <div class="info-box"><strong>💡 Tips:</strong><br>• Router button opens your router admin page (default IP 192.168.18.1).<br>• Ping checks connectivity.<br>• Follow troubleshooting if ping fails.</div></div>`;
+            <div class="info-box" style="background:#dbeafe; border-radius:12px; padding:12px; margin-top:12px;">💡 Tips: Use Detect to find your router IP, then Open Router to access admin page. Ping tests your internet connection.</div></div>`;
         document.getElementById('appContent').innerHTML = html;
-        document.querySelectorAll('.nav-item').forEach(btn=>btn.classList.remove('active'));
-        let networkNav = Array.from(document.querySelectorAll('.nav-item')).find(b=>b.getAttribute('data-page')==='network');
-        if(networkNav) networkNav.classList.add('active');
+        document.querySelectorAll('.nav-item').forEach(btn => btn.classList.remove('active'));
+        let networkNav = Array.from(document.querySelectorAll('.nav-item')).find(b => b.getAttribute('data-page') === 'network');
+        if (networkNav) networkNav.classList.add('active');
     }
-    function openRouterPage() { let routerIp = document.getElementById('routerIpInput')?.value.trim() || '192.168.18.1'; let url = routerIp.startsWith('http') ? routerIp : 'http://' + routerIp; window.open(url, '_blank'); showToast('Opening router page: ' + routerIp); }
-
-    // ---------- BLOCKED SCREEN (FIXED PAY NOW) ----------
-    function showBlockedScreen() {
-        let invoices = getClientInvoices();
-        let unpaidInvoices = invoices.filter(i => i.due > 0);
-        let totalDue = unpaidInvoices.reduce((s,i)=>s+(i.due||0),0);
-        let html = `<div class="blocked-screen"><div class="blocked-card"><div class="blocked-icon">🚫</div><div class="blocked-title">Service Suspended</div><div class="blocked-message">Your account has been <strong>blocked due to non-payment</strong>.<br>Outstanding due: <strong>${formatMoney(totalDue)}</strong><br><br>Please pay your dues to restore service.</div><div style="margin:20px 0; text-align:left;"><div style="font-weight:600; margin-bottom:10px;">📄 Unpaid Invoices:</div>${renderInvoicesTable(false)}</div>${unpaidInvoices.length > 0 ? `<button class="login-btn" onclick="payFirstUnpaidInvoice()">💰 Pay Now</button>` : ''}<button class="login-btn modal-secondary" style="margin-top:12px;" onclick="logout()">Logout</button></div></div>`;
-        document.body.innerHTML = html;
-        window.payFirstUnpaidInvoice = function() {
-            let invoices = getClientInvoices();
-            let unpaid = invoices.filter(i => i.due > 0);
-            if (unpaid.length) { showPaymentModal(unpaid[0].id); }
-            else { alert("No dues found. Please contact support."); }
-        };
-    }
-
-    // ---------- DASHBOARD & INVOICES ----------
-    function renderDashboard() {
-        if(!currentUser || isBlocked) return;
-        let invoices = getClientInvoices();
-        let totalDue = invoices.reduce((s,i)=>s+(i.due||0),0);
-        let totalPaid = getClientFinance().filter(p=>(p.type||'income')!=='expense').reduce((s,p)=>s+(p.amount||0),0);
-        let pendingComplaints = mainData.complaints.filter(c=>(c.clientId===currentUser.id||c.phone===currentUser.mobile) && c.status!=='Resolved').length;
-        let statusText = isClientInactive(currentUser) ? 'Inactive (Blocked)' : 'Active';
-        let statusClass = isClientInactive(currentUser) ? 'status-inactive' : 'status-active';
-        let html = `<div class="stats-grid"><div class="stat-card"><div class="stat-icon">📶</div><div class="stat-value">${currentUser.package||'Standard'}</div><div class="stat-label">Package</div></div>
-            <div class="stat-card"><div class="stat-icon">💰</div><div class="stat-value">${formatMoney(totalDue)}</div><div class="stat-label">Due Amount</div></div>
-            <div class="stat-card"><div class="stat-icon">✅</div><div class="stat-value">${formatMoney(totalPaid)}</div><div class="stat-label">Total Paid</div></div>
-            <div class="stat-card"><div class="stat-icon">🛠️</div><div class="stat-value">${pendingComplaints}</div><div class="stat-label">Active Complaints</div></div></div>
-            <div style="background:#f8fafc; border-radius:16px; padding:12px; margin-bottom:16px; text-align:center;"><span>📊 Account Status: </span><span class="status-badge ${statusClass}">${statusText}</span></div>`;
-        if(totalDue>0) html += `<div class="banner-warning"><div>💰 Payment Due: ${formatMoney(totalDue)}</div><button class="banner-btn" onclick="showPage('invoices')">Pay Now →</button></div>`;
-        html += `<div class="quick-actions"><button class="action-btn" onclick="showPage('complaints')"><div class="action-icon">➕</div><div class="action-label">Complaint</div></button><button class="action-btn" onclick="showPage('invoices')"><div class="action-icon">🧾</div><div class="action-label">Bills</div></button><button class="action-btn" onclick="showNetworkPage()"><div class="action-icon">📡</div><div class="action-label">Network</div></button><button class="action-btn" onclick="whatsAppSupport()"><div class="action-icon">🟢</div><div class="action-label">Support</div></button></div>`;
-        html += `<div class="section-card"><div class="section-header"><span class="section-title">📋 Recent Invoices</span><span class="view-all" onclick="showPage('invoices')">All →</span></div>`;
-        if(invoices.length) {
-            invoices.slice(0,3).forEach(i => {
-                let due = i.due||0;
-                html += `<div class="invoice-item" onclick="toggleInvoiceDetail('${i.id}')"><div class="invoice-summary"><div><strong>${i.billMonth||i.date||'-'}</strong><div style="color:#64748b;font-size:11px;">Due: ${i.dueDate||'-'}</div></div><div>${formatMoney(i.total||0)} <span class="badge ${due<=0?'badge-paid':'badge-unpaid'}">${due<=0?'Paid':'Due'}</span></div></div><div id="detail-${i.id}" class="invoice-detail"><div class="flex-between"><span>Total:</span><strong>${formatMoney(i.total||0)}</strong></div><div class="flex-between"><span>Paid:</span><strong>${formatMoney(i.received||0)}</strong></div><div class="flex-between"><span>Due:</span><strong style="color:#dc2626">${formatMoney(due)}</strong></div><div class="button-group"><button class="login-btn" style="margin-top:12px;" onclick="event.stopPropagation();showPaymentModal('${i.id}')">💳 Pay This Bill</button><button class="login-btn modal-secondary" style="margin-top:12px;" onclick="event.stopPropagation();showPaymentVerificationModal('${i.id}')">✅ Verify Payment</button></div></div></div>`;
-            });
-        } else html += '<div class="empty-state">No invoices yet</div>';
-        html += `</div>`;
-        document.getElementById('appContent').innerHTML = html;
-    }
-
-    function renderInvoices() {
-        if(!currentUser || isBlocked) return;
-        let html = `<div class="section-card"><div class="section-header"><span class="section-title">📄 All Invoices</span></div>${renderInvoicesTable(true)}<div class="info-box">💡 ${mainData.appSettings?.invoiceFooter||'Thank you for choosing Fire.net.pk'}<br>📱 Pay via JazzCash/Easypaisa: ${getSupportWA()}</div></div>`;
-        document.getElementById('appContent').innerHTML = html;
-    }
-
-    function toggleInvoiceDetail(id) { let el = document.getElementById('detail-'+id); if(el) el.classList.toggle('show'); }
-    function showPage(page) {
-        if(isBlocked) { showBlockedScreen(); return; }
-        document.querySelectorAll('.nav-item').forEach(btn=>btn.classList.remove('active'));
-        let activeBtn = Array.from(document.querySelectorAll('.nav-item')).find(b=>b.getAttribute('data-page')===page);
-        if(activeBtn) activeBtn.classList.add('active');
-        if(page==='dashboard') renderDashboard();
-        else if(page==='invoices') renderInvoices();
-        else if(page==='complaints') renderComplaints();
-        else if(page==='network') showNetworkPage();
-    }
-    function updateBanner() {
-        if(isBlocked) return;
-        let due = getClientInvoices().reduce((s,i)=>s+(i.due||0),0);
-        let bannerDiv = document.getElementById('bannerContainer');
-        if(due>0) bannerDiv.innerHTML = `<div class="banner-warning"><div>💰 Payment Due: ${formatMoney(due)}</div><button class="banner-btn" onclick="showPage('invoices')">Pay Now</button></div>`;
-        else bannerDiv.innerHTML = `<div class="banner-warning banner-success"><div>✅ Account Active | No Dues</div></div>`;
-    }
-
-    // ---------- SCROLLING NEWS ----------
-    function updateNews() {
-        let tickerDiv = document.getElementById('newsTicker');
-        if (!tickerDiv) return;
-        let newsText = mainData.clientNews?.active ? mainData.clientNews.text : (mainData.news?.active ? mainData.news.text : 'Welcome to Fire.net.pk');
-        let contentDiv = tickerDiv.querySelector('.ticker-content');
-        if (!contentDiv) return;
-        contentDiv.innerHTML = `<span>📢 ${escapeHtml(newsText)}</span><span>📢 ${escapeHtml(newsText)}</span>`;
+    function openRouterPage() {
+        let routerIp = document.getElementById('routerIpInput')?.value.trim() || '192.168.18.1';
+        window.open('http://' + routerIp, '_blank');
+        showToast('Opening router page: ' + routerIp);
     }
 
     // ---------- LOGIN & SESSION ----------
     function clientLogin() {
         let mobile = document.getElementById('loginMobile').value.trim().replace(/\D/g,'');
-        if(mobile.length===10 && mobile.startsWith('3')) mobile='0'+mobile;
+        if (mobile.length === 10 && mobile.startsWith('3')) mobile = '0' + mobile;
         let pwd = document.getElementById('loginPassword').value.trim();
-        let client = mainData.clients.find(c => (c.mobile?.replace(/\D/g,'')===mobile) && (c.ccode===pwd || c.pin===pwd));
-        if(!client) { showToast('Invalid credentials'); return; }
+        let client = mainData.clients.find(c => (c.mobile?.replace(/\D/g,'') === mobile) && (c.ccode === pwd || c.pin === pwd));
+        if (!client) { showToast('Invalid mobile number or C.Code'); return; }
         currentUser = client;
-        isBlocked = isClientInactive(currentUser);
-        localStorage.setItem('firenet_client_session', JSON.stringify({id:client.id, name:client.name}));
-        document.getElementById('loginPage').style.display='none';
-        document.getElementById('mainApp').style.display='block';
-        document.getElementById('userName').innerText = currentUser.name;
-        document.getElementById('userPackage').innerHTML = `Package: ${currentUser.package||'Standard'} • ${formatMoney(currentUser.monthlyFee||currentUser.bill||0)}/month`;
-        document.getElementById('userAvatar').innerText = (currentUser.name||'U')[0];
-        let statusDiv = document.getElementById('userStatus');
-        if(isBlocked) statusDiv.innerHTML = '<span class="status-badge status-inactive">⚠️ Inactive (Blocked)</span>';
-        else statusDiv.innerHTML = '<span class="status-badge status-active">✅ Active</span>';
-        updateNews(); updateBell();
-        if(isBlocked) showBlockedScreen();
-        else { updateBanner(); showPage('dashboard'); }
-        showToast(`Welcome ${currentUser.name}`);
+        isBlocked = (client.active === false);
+        localStorage.setItem('firenet_client_session', JSON.stringify({ id: client.id, name: client.name }));
+        document.getElementById('loginPage').style.display = 'none';
+        document.getElementById('mainApp').style.display = 'block';
+        document.getElementById('userName').innerText = client.name;
+        let monthlyFee = client.monthlyFee || client.bill || 0;
+        document.getElementById('userPackage').innerHTML = `Package: ${client.package || 'Standard'} • ${formatMoney(monthlyFee)}/month`;
+        document.getElementById('userAvatar').innerText = (client.name || 'U').charAt(0).toUpperCase();
+        updateNewsTicker();
+        if (isBlocked) { document.getElementById('appContent').innerHTML = `<div class="section-card"><div class="empty-state">Account is blocked. Please contact support.</div></div>`; return; }
+        showPage('dashboard');
+        showToast(`Welcome ${client.name}`);
     }
-    function logout() {
-        localStorage.removeItem('firenet_client_session');
-        currentUser = null; isBlocked = false;
-        document.getElementById('mainApp').style.display = 'none';
-        document.getElementById('loginPage').style.display = 'flex';
-        location.reload();
+    function logout() { localStorage.removeItem('firenet_client_session'); currentUser = null; document.getElementById('mainApp').style.display = 'none'; document.getElementById('loginPage').style.display = 'flex'; }
+    function whatsAppSupport() { let num = getSupportWA().replace(/\D/g,''); let fn = num.startsWith('92') ? num : '92' + num.slice(1); window.open(`https://wa.me/${fn}?text=Help needed`,'_blank'); }
+    function showPage(page) {
+        if (isBlocked) return;
+        document.querySelectorAll('.nav-item').forEach(btn => btn.classList.remove('active'));
+        let activeBtn = Array.from(document.querySelectorAll('.nav-item')).find(b => b.getAttribute('data-page') === page);
+        if (activeBtn) activeBtn.classList.add('active');
+        if (page === 'dashboard') renderDashboard();
+        else if (page === 'invoices') renderInvoices();
+        else if (page === 'complaints') renderComplaints();
+        else if (page === 'network') showNetworkPage();
     }
-    function whatsAppSupport() { let num = getSupportWA().replace(/\D/g,''); let fn = num.startsWith('92')?num:'92'+num.slice(1); window.open(`https://wa.me/${fn}?text=Help needed`,'_blank'); }
+    function refreshCurrentPage() {
+        if (!currentUser || isBlocked) return;
+        let activePage = document.querySelector('.nav-item.active')?.getAttribute('data-page') || 'dashboard';
+        if (activePage === 'dashboard') renderDashboard();
+        else if (activePage === 'invoices') renderInvoices();
+        else if (activePage === 'complaints') renderComplaints();
+        else if (activePage === 'network') showNetworkPage();
+    }
+
     function checkSession() {
         let sess = localStorage.getItem('firenet_client_session');
-        if(sess) {
-            let u = JSON.parse(sess);
-            currentUser = mainData.clients.find(c => c.id === u.id);
-            if(currentUser) {
-                isBlocked = isClientInactive(currentUser);
-                document.getElementById('loginPage').style.display='none';
-                document.getElementById('mainApp').style.display='block';
-                document.getElementById('userName').innerText = currentUser.name;
-                document.getElementById('userPackage').innerHTML = `Package: ${currentUser.package||'Standard'} • ${formatMoney(currentUser.monthlyFee||currentUser.bill||0)}/month`;
-                document.getElementById('userAvatar').innerText = (currentUser.name||'U')[0];
-                let statusDiv = document.getElementById('userStatus');
-                if(isBlocked) statusDiv.innerHTML = '<span class="status-badge status-inactive">⚠️ Inactive (Blocked)</span>';
-                else statusDiv.innerHTML = '<span class="status-badge status-active">✅ Active</span>';
-                updateNews(); updateBell();
-                if(isBlocked) showBlockedScreen();
-                else { updateBanner(); showPage('dashboard'); }
-            } else localStorage.removeItem('firenet_client_session');
+        if (sess) {
+            try {
+                let u = JSON.parse(sess);
+                currentUser = mainData.clients.find(c => c.id === u.id);
+                if (currentUser) {
+                    isBlocked = (currentUser.active === false);
+                    document.getElementById('loginPage').style.display = 'none';
+                    document.getElementById('mainApp').style.display = 'block';
+                    document.getElementById('userName').innerText = currentUser.name;
+                    let monthlyFee = currentUser.monthlyFee || currentUser.bill || 0;
+                    document.getElementById('userPackage').innerHTML = `Package: ${currentUser.package || 'Standard'} • ${formatMoney(monthlyFee)}/month`;
+                    document.getElementById('userAvatar').innerText = (currentUser.name || 'U').charAt(0).toUpperCase();
+                    updateNewsTicker();
+                    if (!isBlocked) showPage('dashboard');
+                    else document.getElementById('appContent').innerHTML = `<div class="section-card"><div class="empty-state">Account is blocked. Please contact support.</div></div>`;
+                } else { localStorage.removeItem('firenet_client_session'); }
+            } catch(e) {}
         }
     }
 
-    // ---------- START ----------
     loadMainData();
     initFirebase();
     checkSession();
-    setInterval(() => {
-        if (currentUser && !isBlocked) {
-            if (!firebaseConnected) loadMainData(); else loadFromFirebase();
-            refreshCurrentUserStatus();
-            updateNews(); updateBell(); updateBanner();
-            let activePage = document.querySelector('.nav-item.active')?.getAttribute('data-page') || 'dashboard';
-            showPage(activePage);
-        }
-    }, 20000);
+    setInterval(() => { if (currentUser && !isBlocked) { loadMainData(); updateNewsTicker(); refreshCurrentPage(); } }, 15000);
 
-    // Expose globals
-    window.clientLogin = clientLogin; window.showPage = showPage; window.toggleNotifications = toggleNotifications; window.markAllRead = markAllRead;
-    window.whatsAppSupport = whatsAppSupport; window.logout = logout; window.submitComplaint = submitComplaint; window.showNetworkPage = showNetworkPage;
-    window.performPing = performPing; window.toggleInvoiceDetail = toggleInvoiceDetail; window.showPaymentModal = showPaymentModal; window.closeModal = closeModal;
-    window.copyToClipboard = copyToClipboard; window.sendPaymentConfirmation = sendPaymentConfirmation; window.openRouterPage = openRouterPage;
-    window.showPaymentVerificationModal = showPaymentVerificationModal; window.whatsAppShareVerification = whatsAppShareVerification;
+    window.clientLogin = clientLogin; window.logout = logout; window.showPage = showPage; window.showPaymentModal = showPaymentModal;
+    window.confirmPayment = confirmPayment; window.closeModal = closeModal; window.submitComplaint = submitComplaint;
+    window.whatsAppSupport = whatsAppSupport; window.showNetworkPage = showNetworkPage; window.detectAndSetRouterIp = detectAndSetRouterIp;
+    window.openRouterPage = openRouterPage; window.performPing = performPing;
 </script>
 </body>
 </html>
